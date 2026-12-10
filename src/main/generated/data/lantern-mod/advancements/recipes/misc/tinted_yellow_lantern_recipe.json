@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "lantern-mod:tinted_yellow_lantern_recipe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_yellow_lantern": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lantern-mod:yellow_lantern"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_yellow_lantern"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "lantern-mod:tinted_yellow_lantern_recipe"
+    ]
+  }
+}

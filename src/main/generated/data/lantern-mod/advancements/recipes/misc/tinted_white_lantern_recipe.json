@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "lantern-mod:tinted_white_lantern_recipe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_lantern": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lantern-mod:white_lantern"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_white_lantern"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "lantern-mod:tinted_white_lantern_recipe"
+    ]
+  }
+}
