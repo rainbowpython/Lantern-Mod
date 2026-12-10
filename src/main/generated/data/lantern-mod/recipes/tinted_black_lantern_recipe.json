@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
+  "group": "lantern-mod:tinted_lanterns",
   "key": {
     "!": {
       "item": "lantern-mod:black_lantern"

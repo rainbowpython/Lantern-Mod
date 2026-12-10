@@ -31,20 +31,21 @@ public class LanternModRecipeProvider extends FabricRecipeProvider {
     }
 
     private void offerColoredLantern(RecipeExporter exporter, Identifier output, Item stainedGlass) {
-        offerLantern(exporter, output, Items.SOUL_LANTERN, stainedGlass);
+        offerLantern(exporter, output, Items.SOUL_LANTERN, stainedGlass, "lantern-mod:colored_lanterns");
     }
 
     private void offerTintedLantern(RecipeExporter exporter, Identifier output, Item coloredLantern) {
-        offerLantern(exporter, output, coloredLantern, Items.TINTED_GLASS);
+        offerLantern(exporter, output, coloredLantern, Items.TINTED_GLASS, "lantern-mod:tinted_lanterns");
     }
 
-    private void offerLantern(RecipeExporter exporter, Identifier output, Item center, Item glass) {
+    private void offerLantern(RecipeExporter exporter, Identifier output, Item center, Item glass, String group) {
         ShapedRecipeJsonBuilder.create(RecipeCategory.MISC, requireItem(output))
                 .pattern(" # ")
                 .pattern("#!#")
                 .pattern(" # ")
                 .input('#', glass)
                 .input('!', center)
+                .group(group)
                 .criterion(hasItem(center), conditionsFromItem(center))
                 .offerTo(exporter, new Identifier(output.getNamespace(), output.getPath() + "_recipe"));
     }
