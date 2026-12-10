@@ -2,7 +2,7 @@
     "parent": "block/block",
     "textures": {
 		"1": "lantern-mod:block/tinted_pink_lantern",
-        "particle": "lantern-mod:block/titned_pink_lantern"
+        "particle": "lantern-mod:block/tinted_pink_lantern"
 	},
     "elements": [
         {   "from": [ 5, 1, 5 ],
