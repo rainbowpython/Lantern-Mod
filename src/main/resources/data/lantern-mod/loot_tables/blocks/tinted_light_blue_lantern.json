@@ -11,11 +11,11 @@
         "entries": [
           {
             "type": "minecraft:item",
-            "name": "lantern-mod:light_blue_lantern"
+            "name": "lantern-mod:tinted_light_blue_lantern"
           }
         ],
         "rolls": 1.0
       }
     ],
-    "random_sequence": "lantern-mod:blocks/light_blue_lantern"
+    "random_sequence": "lantern-mod:blocks/tinted_light_blue_lantern"
   }
