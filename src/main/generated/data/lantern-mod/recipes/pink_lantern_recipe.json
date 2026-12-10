@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "lantern-mod:colored_lanterns",
+  "key": {
+    "!": {
+      "item": "minecraft:soul_lantern"
+    },
+    "#": {
+      "item": "minecraft:pink_stained_glass"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#!#",
+    " # "
+  ],
+  "result": {
+    "item": "lantern-mod:pink_lantern"
+  }
+}
